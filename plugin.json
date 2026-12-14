@@ -1,6 +1,6 @@
 {
     "name": "AdminNotification",
-    "version": "5.1.0",
+    "version": "6.0.0",
     "description": "Adds the ability for Piwik administrators to include an informative message to all user's dashboards. This uses the built in Notification function.",
     "license": "GPL v3+",
     "keywords": [
@@ -10,7 +10,7 @@
     "homepage": "https:\/\/github.com\/jbrule\/piwikplugin-AdminNotification",
     "theme": false,
     "require": {
-        "matomo": ">=5.0.0-rc1,<6.0.0-b1"
+        "matomo": ">=6.0.0-b1,<7.0.0-b1"
     },
     "authors": [
         {

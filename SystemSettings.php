@@ -44,6 +44,8 @@ class SystemSettings extends \Piwik\Settings\Plugin\SystemSettings
 
     protected function init()
     {
+        $this->title = 'Admin Notification';
+
         $this->enabled = $this->createEnabledSetting();
 
         $this->messageTitle = $this->createTitleSetting();
